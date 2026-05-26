@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="DebugSimulator/DebugSimulator.csproj" Id="98000a12-a6df-492e-995d-8cf1fd8db190" />
+  <Project Path="VectorLine/VectorLine.csproj" />
+</Solution>

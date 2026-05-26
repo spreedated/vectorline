@@ -1,0 +1,27 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:ve="using:VectorLine.ViewElements"
+             mc:Ignorable="d"
+             d:DesignWidth="300"
+             x:Class="VectorLine.ViewElements.LineupCard"
+             x:Name="me">
+  
+    <Border Background="#182231" CornerRadius="14" Padding="12" Margin="0,8,0,0">
+        <StackPanel Spacing="10">
+            <Border Height="120" CornerRadius="10" Background="#2A3647" ClipToBounds="True">
+                <!-- THUMBNAIL -->
+                <Image Source="{Binding Thumbnail, ElementName=me}" Stretch="Fill" />
+            </Border>
+            <!-- TITLE -->
+            <TextBlock Text="{Binding Title, ElementName=me}" FontSize="17" FontWeight="Bold" Foreground="White"/>
+            <!-- DESCRIPTION -->
+            <TextBlock Text="{Binding Description, ElementName=me}" TextWrapping="Wrap" Foreground="#98A2B3" FontSize="12"/>
+            <!-- TAGS -->
+            <StackPanel x:Name="TagsPanel" Orientation="Horizontal" Spacing="8">
+                <ve:LineupCardTagElement/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>

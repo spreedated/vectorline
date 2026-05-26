@@ -1,0 +1,24 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="VectorLine.ViewElements.LineupContent">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <!-- TITLE -->
+        <StackPanel>
+            <TextBlock Text="Mirage Window Smoke"  FontSize="34" FontWeight="Bold" Foreground="White"/>
+            <TextBlock Text="Stand in T Spawn • Aim at antenna • Jumpthrow" Margin="0,6,0,0" FontSize="15" Foreground="#98A2B3"/>
+        </StackPanel>
+        <!-- MAIN PREVIEW -->
+        <Border Grid.Row="1" Margin="0,24,0,24" Background="#182231" CornerRadius="18">
+            <Grid>
+                <!-- VIDEO / IMAGE -->
+                <Border Margin="14" CornerRadius="14" Background="#2A3647">
+                    <!-- Placeholder for video or image content -->
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

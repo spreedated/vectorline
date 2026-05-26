@@ -1,0 +1,51 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="VectorLine.App"
+             RequestedThemeVariant="Dark">
+  
+    <Application.Resources>
+        <FontFamily x:Key="Stratum2Bold">/Resources/Fonts#Stratum2 Bd</FontFamily>
+        <FontFamily x:Key="Stratum2Medium">/Resources/Fonts#Stratum2 Md</FontFamily>
+        <FontFamily x:Key="Stratum2Regular">/Resources/Fonts#Stratum2 Rg</FontFamily>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme />
+
+        <Style Selector="Button">
+         <Setter Property="Foreground" Value="WhiteSmoke"/>
+        </Style>
+      
+        <Style Selector="Label">
+          <Setter Property="Foreground" Value="WhiteSmoke"/>
+        </Style>
+
+        <Style Selector="TextBlock">
+          <Setter Property="Foreground" Value="WhiteSmoke"/>
+        </Style>
+
+       <Style Selector="Window">
+        <Setter Property="WindowStartupLocation" Value="Manual"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Opacity" Value="0.8"/>
+        <Setter Property="ShowInTaskbar" Value="True"/>
+        <Setter Property="Width" Value="220"/>
+        <Setter Property="WindowDecorations" Value="None"/>
+        <!--<Setter Property="TransparencyLevelHint" Value="AcrylicBlur"/>-->
+      </Style>
+
+      <Style Selector="CheckBox">
+        <Setter Property="Foreground" Value="Green"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="BorderBrush" Value="Blue"/>
+        <Setter Property="BorderThickness" Value="0"/>
+      </Style>
+
+      <Style Selector="Border#BorderWindow">
+        <Setter Property="Background" Value="#222222"/>
+        <Setter Property="CornerRadius" Value="16"/>
+        <Setter Property="Padding" Value="8"/>
+      </Style>
+
+    </Application.Styles>
+</Application>
